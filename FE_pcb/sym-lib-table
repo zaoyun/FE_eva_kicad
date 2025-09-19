@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ProPrj_FE_-easyedapro")(type "KiCad")(uri "${KIPRJMOD}/ProPrj_FE_-easyedapro.kicad_sym")(options "")(descr ""))
+)
